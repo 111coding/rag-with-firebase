@@ -1,0 +1,16 @@
+# Document Parsing
+langchain_community==0.3.26 # for langchain-teddynote
+langchain-teddynote==0.3.45 # for HPW
+pdfplumber==0.11.7 # for PDF
+docx2txt==0.9 # for DOCX
+
+# Embedding & Inference
+google-genai==1.50.1
+
+# Save to firestore
+google-cloud-firestore==2.21.0
+
+
+# firestore
+google-cloud==0.34.0
+firebase_admin==7.1.0
